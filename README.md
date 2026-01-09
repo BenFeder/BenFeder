@@ -7,7 +7,7 @@ Web Developer
 I am versed in web development primarily front end but also full stack. I have real experience with creating code projects for the web from static websites to dynamic pages and web apps.
 
 * 🌍  I'm based in New York
-* 🖥️  See my portfolio at [My Portfolio](http://benfeder.github.io/JS-mod4-advanced-project/)
+* 🖥️  See my portfolio at [My Portfolio](https://benfeder.github.io/MyPortfolio/)
 * ✉️  You can contact me at [BenjaminTFeder@gmail.com](mailto:BenjaminTFeder@gmail.com)
 
 <p align="left">
